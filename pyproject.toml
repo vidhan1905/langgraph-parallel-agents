@@ -1,0 +1,16 @@
+[project]
+name = "langgraph-parallel-execution"
+version = "0.1.0"
+description = "Step-by-step guide to parallel execution in LangGraph"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph",
+    "langchain-core",
+    "langchain-openai",
+    "python-dotenv",
+    "grandalf",
+    "reportlab",
+    "pypdf",
+    "tavily-python",
+    "pyppeteer>=2.0.0",
+]
